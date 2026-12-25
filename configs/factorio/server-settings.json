@@ -1,0 +1,22 @@
+{
+  "name": "My Factorio Server",
+  "description": "Multiplayer factory server sized with GamerWin Cloud",
+  "tags": [
+    "co-op",
+    "factory"
+  ],
+  "max_players": 6,
+  "visibility": {
+    "public": false,
+    "lan": true
+  },
+  "require_user_verification": true,
+  "max_upload_in_kilobytes_per_second": 1500,
+  "max_upload_slots": 2,
+  "autosave_interval": 15,
+  "autosave_slots": 5,
+  "afk_autokick_interval": 0,
+  "auto_pause": true,
+  "only_admins_can_pause_the_game": true,
+  "game_password": "CHANGE_ME_PASS"
+}

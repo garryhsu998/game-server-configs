@@ -1,0 +1,10 @@
+{
+  "ServerName": "My Vintage Story Server",
+  "Port": 42420,
+  "MaxClients": 8,
+  "Password": "CHANGE_ME_PASS",
+  "AdvertiseServer": false,
+  "AllowPvP": false,
+  "MaxChunkRadius": 8,
+  "AutoSaveIntervalSeconds": 900
+}

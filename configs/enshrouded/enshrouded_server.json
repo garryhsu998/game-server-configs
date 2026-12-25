@@ -1,0 +1,32 @@
+{
+  "name": "My Enshrouded Server",
+  "saveDirectory": "./savegame",
+  "logDirectory": "./logs",
+  "ip": "0.0.0.0",
+  "queryPort": 15637,
+  "slotCount": 6,
+  "voiceChatMode": "Proximity",
+  "enableVoiceChat": true,
+  "enableTextChat": true,
+  "gameSettingsPreset": "Default",
+  "userGroups": [
+    {
+      "name": "Admin",
+      "password": "CHANGE_ME_ADMIN_PASS",
+      "canKickBan": true,
+      "canAccessInventories": true,
+      "canEditBase": true,
+      "canExtendBase": true,
+      "reservedSlots": 1
+    },
+    {
+      "name": "Friends",
+      "password": "CHANGE_ME_PLAYER_PASS",
+      "canKickBan": false,
+      "canAccessInventories": true,
+      "canEditBase": true,
+      "canExtendBase": true,
+      "reservedSlots": 0
+    }
+  ]
+}

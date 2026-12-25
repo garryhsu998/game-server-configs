@@ -1,0 +1,257 @@
+[
+  {
+    "slug": "palworld",
+    "name": "Palworld",
+    "udpPorts": [
+      "8211",
+      "27015"
+    ],
+    "tcpPorts": [],
+    "notes": "8211 is game traffic; 27015 is Steam query. Enable 25575 TCP only if using RCON externally."
+  },
+  {
+    "slug": "enshrouded",
+    "name": "Enshrouded",
+    "udpPorts": [
+      "15636",
+      "15637"
+    ],
+    "tcpPorts": [],
+    "notes": "15637 UDP is primary query/game port; keep 15636 UDP open if using legacy slot mapping."
+  },
+  {
+    "slug": "minecraft",
+    "name": "Minecraft (Java & Bedrock)",
+    "udpPorts": [
+      "19132"
+    ],
+    "tcpPorts": [
+      "25565"
+    ],
+    "notes": "Java Edition uses 25565 TCP; Bedrock / Geyser crossplay uses 19132 UDP."
+  },
+  {
+    "slug": "valheim",
+    "name": "Valheim",
+    "udpPorts": [
+      "2456-2458"
+    ],
+    "tcpPorts": [],
+    "notes": "Valheim requires the contiguous 3-port UDP range 2456–2458 unless running Steam PlayFab crossplay."
+  },
+  {
+    "slug": "factorio",
+    "name": "Factorio",
+    "udpPorts": [
+      "34197"
+    ],
+    "tcpPorts": [],
+    "notes": "Single UDP port 34197 handles multiplayer traffic; RCON (27015 TCP) should stay bound to localhost."
+  },
+  {
+    "slug": "farming-simulator-25",
+    "name": "Farming Simulator 25",
+    "udpPorts": [
+      "10823"
+    ],
+    "tcpPorts": [
+      "8080",
+      "10823"
+    ],
+    "notes": "10823 TCP/UDP for game sessions; 8080 TCP for the dedicated web administration panel."
+  },
+  {
+    "slug": "7-days-to-die",
+    "name": "7 Days to Die",
+    "udpPorts": [
+      "26900-26903"
+    ],
+    "tcpPorts": [
+      "26900"
+    ],
+    "notes": "26900 TCP + 26900–26903 UDP cover LiteNetLib and Steam networking."
+  },
+  {
+    "slug": "ark-survival-ascended",
+    "name": "ARK: Survival Ascended",
+    "udpPorts": [
+      "7777-7778",
+      "27015"
+    ],
+    "tcpPorts": [],
+    "notes": "7777–7778 UDP for game traffic + 27015 UDP for query. Open 27020 TCP only for remote RCON."
+  },
+  {
+    "slug": "ark-survival-evolved",
+    "name": "ARK: Survival Evolved",
+    "udpPorts": [
+      "7777-7778",
+      "27015"
+    ],
+    "tcpPorts": [],
+    "notes": "7777–7778 UDP for game traffic + 27015 UDP for Steam server browser visibility."
+  },
+  {
+    "slug": "v-rising",
+    "name": "V Rising",
+    "udpPorts": [
+      "9876",
+      "9877"
+    ],
+    "tcpPorts": [],
+    "notes": "9876 UDP for game connections and 9877 UDP for server list queries."
+  },
+  {
+    "slug": "project-zomboid",
+    "name": "Project Zomboid",
+    "udpPorts": [
+      "16261",
+      "16262"
+    ],
+    "tcpPorts": [],
+    "notes": "16261 UDP for initial connection and 16262 UDP for direct player data streams."
+  },
+  {
+    "slug": "core-keeper",
+    "name": "Core Keeper",
+    "udpPorts": [
+      "27015"
+    ],
+    "tcpPorts": [],
+    "notes": "Default Game ID sessions use Steam relay; direct IP hosting uses UDP query/game ports."
+  },
+  {
+    "slug": "vintage-story",
+    "name": "Vintage Story",
+    "udpPorts": [
+      "42420"
+    ],
+    "tcpPorts": [
+      "42420"
+    ],
+    "notes": "42420 TCP + UDP handles all Vintage Story dedicated server traffic."
+  },
+  {
+    "slug": "satisfactory",
+    "name": "Satisfactory",
+    "udpPorts": [
+      "7777"
+    ],
+    "tcpPorts": [
+      "7777"
+    ],
+    "notes": "Satisfactory 1.0+ unified both game traffic and the Server Manager API onto port 7777 TCP + UDP."
+  },
+  {
+    "slug": "terraria",
+    "name": "Terraria (Vanilla / tModLoader)",
+    "udpPorts": [],
+    "tcpPorts": [
+      "7777"
+    ],
+    "notes": "7777 TCP is the default listening port for both Vanilla and tModLoader servers."
+  },
+  {
+    "slug": "dont-starve-together",
+    "name": "Don't Starve Together",
+    "udpPorts": [
+      "10998",
+      "10999"
+    ],
+    "tcpPorts": [],
+    "notes": "Separate UDP ports for the Surface (Master) and Caves shard processes."
+  },
+  {
+    "slug": "abiotic-factor",
+    "name": "Abiotic Factor",
+    "udpPorts": [
+      "7777",
+      "27015"
+    ],
+    "tcpPorts": [],
+    "notes": "7777 UDP for gameplay and 27015 UDP for Steam server queries."
+  },
+  {
+    "slug": "sons-of-the-forest",
+    "name": "Sons of the Forest",
+    "udpPorts": [
+      "8766",
+      "9700",
+      "27016"
+    ],
+    "tcpPorts": [],
+    "notes": "All three UDP ports (8766 game, 27016 query, 9700 blob sync) are required to avoid join timeouts."
+  },
+  {
+    "slug": "soulmask",
+    "name": "Soulmask",
+    "udpPorts": [
+      "8777",
+      "27015"
+    ],
+    "tcpPorts": [],
+    "notes": "8777 UDP for game traffic + 27015 UDP for Steam query visibility."
+  },
+  {
+    "slug": "counter-strike-2",
+    "name": "Counter-Strike 2",
+    "udpPorts": [
+      "27015"
+    ],
+    "tcpPorts": [
+      "27015"
+    ],
+    "notes": "27015 UDP for gameplay + 27015 TCP for RCON. Also requires a Steam GSLT for public play."
+  },
+  {
+    "slug": "rust",
+    "name": "Rust",
+    "udpPorts": [
+      "28015"
+    ],
+    "tcpPorts": [
+      "28016",
+      "28082"
+    ],
+    "notes": "28015 UDP game, 28016 TCP RCON, and 28082 TCP for Rust+ mobile companion app."
+  },
+  {
+    "slug": "dayz",
+    "name": "DayZ",
+    "udpPorts": [
+      "2302-2305",
+      "27016"
+    ],
+    "tcpPorts": [],
+    "notes": "2302–2305 UDP game/BattlEye/query ports plus 27016 UDP for Steam server browser."
+  },
+  {
+    "slug": "hytale",
+    "name": "Hytale",
+    "udpPorts": [
+      "5520"
+    ],
+    "tcpPorts": [],
+    "notes": "Default 5520 UDP; verify current patch notes if running pre-release server builds."
+  },
+  {
+    "slug": "windrose",
+    "name": "Windrose",
+    "udpPorts": [
+      "7777",
+      "27015"
+    ],
+    "tcpPorts": [],
+    "notes": "7777 UDP game traffic + 27015 UDP query port."
+  },
+  {
+    "slug": "runescape-dragonwilds",
+    "name": "RuneScape: Dragonwilds",
+    "udpPorts": [
+      "7777",
+      "27015"
+    ],
+    "tcpPorts": [],
+    "notes": "7777 UDP game connections + 27015 UDP Steam query."
+  }
+]

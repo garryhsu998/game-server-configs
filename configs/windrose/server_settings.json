@@ -1,0 +1,10 @@
+{
+  "serverName": "My Windrose Server",
+  "worldSaveName": "my_windrose_server",
+  "port": 7777,
+  "queryPort": 27015,
+  "maxPlayers": 6,
+  "pvpEnabled": false,
+  "autoSaveMinutes": 15,
+  "password": "CHANGE_ME_PASS"
+}

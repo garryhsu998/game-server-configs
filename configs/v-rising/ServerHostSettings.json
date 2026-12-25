@@ -1,0 +1,16 @@
+{
+  "Name": "My V Rising Server",
+  "Description": "V Rising server preset sized with GamerWin Cloud",
+  "Port": 9876,
+  "QueryPort": 9877,
+  "MaxConnectedUsers": 8,
+  "MaxConnectedAdmins": 4,
+  "ServerFps": 30,
+  "SaveName": "my_v_rising_server",
+  "Password": "CHANGE_ME_PASS",
+  "ListOnSteam": false,
+  "ListOnEOS": false,
+  "AutoSaveCount": 20,
+  "AutoSaveInterval": 900,
+  "GameSettingsPreset": "StandardPvE"
+}

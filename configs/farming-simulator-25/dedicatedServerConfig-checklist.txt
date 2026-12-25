@@ -1,0 +1,9 @@
+Server Name: My Farming Simulator 25 Server
+Recommended Player Slots: 6 slots
+Autosave Interval: every 15 minutes
+Crossplay Enabled: PC only
+Recommended Mod Storage Budget: 15–25 GB (increase if running multiple custom maps)
+Checklist:
+1. Keep every ModHub mod version identical between host and joining players.
+2. Pause time scale when all farms are offline to prevent unwanted crop withering.
+3. Download a local savegame zip from the web panel before adding script mods.

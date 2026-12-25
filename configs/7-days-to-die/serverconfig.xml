@@ -1,0 +1,10 @@
+<ServerSettings>
+  <property name="ServerName" value="My 7 Days to Die Server" />
+  <property name="ServerPort" value="26900" />
+  <property name="ServerMaxPlayerCount" value="6" />
+  <property name="ServerPassword" value="CHANGE_ME_PASS" />
+  <property name="PlayerKillingMode" value="0" />
+  <property name="MaxSpawnedZombies" value="48" />
+  <property name="BloodMoonEnemyCount" value="12" />
+  <property name="ServerVisibility" value="1" />
+</ServerSettings>

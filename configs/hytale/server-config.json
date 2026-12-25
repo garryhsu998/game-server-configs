@@ -1,0 +1,9 @@
+{
+  "ServerName": "My Hytale Server",
+  "Port": 5520,
+  "MaxPlayers": 8,
+  "Password": "CHANGE_ME_PASS",
+  "PvPEnabled": false,
+  "AutoSaveMinutes": 15,
+  "TargetMemoryGb": 6
+}

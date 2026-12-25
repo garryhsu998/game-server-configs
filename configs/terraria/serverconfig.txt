@@ -1,0 +1,10 @@
+world=Worlds/my_terraria_server.wld
+autocreate=3
+worldname=My Terraria Server
+difficulty=1
+maxplayers=6
+port=7777
+password=CHANGE_ME_PASS
+motd=Welcome to My Terraria Server
+npcstream=60
+secure=1
